@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# builds
+client/dist/
+server/dist/
+
+# env files
+*.env
+
+# misc
+.DS_Store
